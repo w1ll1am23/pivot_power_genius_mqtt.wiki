@@ -3,10 +3,46 @@ Welcome to the pivot_power_genius_mqtt wiki!
 # The following tools will be required.
 
 - 2.7mm Triangle Head screw driver. I bought these (https://www.amazon.com/dp/B01GYSW84C/ref=cm_sw_em_r_mt_dp_U_3DvnCbZBRZZWD)
-- Phillips head screw driver
+- Phillips head screwdriver
 - Snips or Soldering iron to remove the Electric Imp
 - Soldering iron to install the esp8266
 
 # Tare down the device
 
-![Step 1](https://photos.app.goo.gl/hDPSACWrf9e86dFt5)
+There are 8 triangle head screws along the bottom of the device that will need removed.
+
+![Step 1](https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/photos/step_1.jpg)
+
+After removing those screws there are two internal phillips head screws that are different sizes that will need remove.
+
+![Step 2](https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/photos/step_2.jpg)
+![Step 3](https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/photos/step_3.jpg)
+
+You can now access the underside of the logic board. It has two phillips head screws holding it in place that will need removed.
+
+![Step 4](https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/photos/under_side.jpg)
+
+Once removed you can pull out the logic board rotate it, and access the Electric Imp that is on top.
+
+![Step 5](https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/photos/top_of_electric_imp.jpg)
+
+The left side of the Electric Imp, the bottom of the photo above has a row of pins that will allow us power an esp8266, control the relays, and utilize the buttons!
+
+The pins are as follows from top to bottom (left to right in the image)
+
+1 -> Vcc (3.3v)
+2 -> Button 2 input (default HIGH)
+3 -> Button 1 input (default HIGH)
+4 -> Relay 2 (LOW is off HIGH is on)
+5 -> Relay 1 (LOW is off HIGH is on)
+6 -> Gnd
+
+![Left side of Electric Imp](https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/photos/left_of_electric_imp.jpg)
+
+All of these pins need to be cut or unsoldered from the Electric Imp in order to remove it and make remove for an esp8266.
+
+There are 2 additional pins on the right side of the Electric Imp as seen in the picture below. Not sure what they do, be we don't need them. They will also need cut/unsoldered in order to remove the Electric Imp.
+![Right of Electric Imp](https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/photos/right_of_electric_imp.jpg)
+
+ I am using an Adafruit Huzzah mostly because it is what I had. I have ordered smaller D1 esp8266s to use for my other Pivot Power Geniuses.
+
