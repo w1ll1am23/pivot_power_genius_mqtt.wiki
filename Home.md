@@ -31,8 +31,8 @@ The left side of the Electric Imp, the bottom of the photo above has a row of pi
 The pins are as follows from top to bottom (left to right in the image)
 
 1 -> Vcc (3.3v)
-2 -> Button 2 input (default HIGH)
-3 -> Button 1 input (default HIGH)
+2 -> Button 1 input (default HIGH)
+3 -> Button 2 input (default HIGH)
 4 -> Relay 2 (LOW is off HIGH is on)
 5 -> Relay 1 (LOW is off HIGH is on)
 6 -> Gnd
