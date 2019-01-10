@@ -2,7 +2,7 @@ Welcome to the pivot_power_genius_mqtt wiki!
 
 # The following tools will be required.
 
-- 2.7mm Triangle Head screw driver. I bought these (https://www.amazon.com/dp/B01GYSW84C/ref=cm_sw_em_r_mt_dp_U_3DvnCbZBRZZWD)
+- 2.3mm Triangle Head screw driver. I bought these (https://www.amazon.com/dp/B01GYSW84C/ref=cm_sw_em_r_mt_dp_U_3DvnCbZBRZZWD)
 - Phillips head screwdriver
 - Snips or Soldering iron to remove the Electric Imp
 - Soldering iron to install the esp8266
@@ -13,7 +13,7 @@ There are 8 triangle head screws along the bottom of the device that will need r
 
 ![Step 1](https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/photos/step_1.jpg)
 
-After removing those screws there are two internal phillips head screws that are different sizes that will need remove.
+After removing those screws there are three internal phillips head screws that are different sizes that will need remove.
 
 ![Step 2](https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/photos/step_2.jpg)
 ![Step 3](https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/photos/step_3.jpg)
