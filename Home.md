@@ -1,15 +1,17 @@
 Welcome to the pivot_power_genius_mqtt wiki!
 
-# The following tools will be required.
+# WARNING: Risk of electrocution! Make sure you are have the Pivot Power Genius disconnected from power at all times while disassembling and wiring up the esp8266. 
+
+## The following tools will be required.
 
 - 2.3mm Triangle Head screw driver. I bought these (https://www.amazon.com/dp/B01GYSW84C/ref=cm_sw_em_r_mt_dp_U_3DvnCbZBRZZWD)
 - Phillips head screwdriver
 - Snips or Soldering iron to remove the Electric Imp
 - Soldering iron to install the esp8266
 
-# Tare down the device
+## Tare down the device
 
-There are 8 triangle head screws along the bottom of the device that will need removed.
+There are 10 triangle head screws along the bottom of the device that will need removed.
 
 ![Step 1](https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/photos/step_1.jpg)
 
@@ -49,7 +51,7 @@ There are 2 additional pins on the right side of the Electric Imp as seen in the
 Now the Electric Imp is removed.
 ![Electric Imp removed](https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/photos/electirc_imp_removed.jpg)
 
-# Wire up the esp8266
+## Wire up the esp8266
 
  I am using an Adafruit Huzzah mostly because it is what I had. I have ordered smaller D1 esp8266s to use for my other Pivot Power Geniuses.
 
@@ -63,6 +65,23 @@ Once soldered you should probably heat shrink or electrical tape the connections
 
 ![Heat shrinked connections](https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/photos/heat_shrink_pins.jpg)
 
-From this point on it is up to you to best position/cut/solder the cables in a way that best works for your eps8266.
+From this point on it is up to you to best position/cut/solder the cables in a way that best works for your eps8266. You can see my wiring in the photos below.
+
+![Left side of esp](https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/photos/left_side_with_esp8266.jpg)
+
+![Right side of esp](https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/photos/right_side_with_esp8266.jpg)
+
+I believe that the Adafruit board I am using has a voltage regulator between the V+ and the esp so I connected the Vcc from the Pivot Power Genius board directly to the esp8266 Vcc, not the breakout board. The Arduino sketch has the pins defined as follows.
+
+```
+1 -> Vcc -> Vcc on the esp8266
+2 -> Button 1 -> Pin #13 on the esp8266
+3 -> Button 2 -> Pin #13 on the esp8266
+4 -> Relay 2 -> Pin #5 on the esp8266
+5 -> Relay 1 -> Pin #4 on the esp8266
+6 -> Gnd -> Ground on the esp8266
+```
+
+**Note, do not connect the usb to serial ftdi device to the esp8266 while it is being powered by the Pivot Power Genius. 
 
 If you haven't done so at this point load the sketch https://github.com/w1ll1am23/pivot_power_genius_mqtt/blob/master/pivot_power_genius_mqtt.ino to the esp8266 before closing the Pivot Power Genius back up.
