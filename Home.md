@@ -75,7 +75,7 @@ I believe that the Adafruit board I am using has a voltage regulator between the
 
 ```
 1 -> Vcc -> Vcc on the esp8266
-2 -> Button 1 -> Pin #13 on the esp8266
+2 -> Button 1 -> Pin #12 on the esp8266
 3 -> Button 2 -> Pin #13 on the esp8266
 4 -> Relay 2 -> Pin #5 on the esp8266
 5 -> Relay 1 -> Pin #4 on the esp8266
